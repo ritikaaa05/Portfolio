@@ -1,76 +1,69 @@
-import img1 from "../assets/images/image3.jpg";
-import img2 from "../assets/images/image6.jpg";
-import img3 from "../assets/images/image5.jpg";
+import img1 from "../assets/images/3.jpg";
+import img2 from "../assets/images/4.jpg";
+import img3 from "../assets/images/5.jpg";
+
+function ProjectCard({ img, title, desc, tag1, tag2, color1, color2 }) {
+  return (
+    <div className="col-md-4 d-flex">
+      <div className="card shadow border-0" style={{ width: "100%", minHeight: "520px" }}>
+        <img src={img} className="card-img-top" style={{ height: "220px", objectFit: "cover" }} />
+        <div className="card-body d-flex flex-column">
+          <h4>{title}</h4>
+          <p className="text-muted">{desc}</p>
+
+          <div>
+            <span className={`badge bg-${color1} me-2`}>{tag1}</span>
+            <span className={`badge bg-${color2}`}>{tag2}</span>
+          </div>
+
+          <div className="mt-auto">
+            <button className="btn btn-primary me-2">Live Demo</button>
+            <button className="btn btn-outline-dark">GitHub</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 function Projects() {
   return (
-    <div className="container py-5">
+    <section className="container py-5">
       <h1 className="text-center fw-bold">My Projects</h1>
-      <p className="text-center text-muted mb-5">
-        Here are some of my recent projects.
-      </p>
+      <p className="text-center text-muted mb-5">Here are some of my recent projects.</p>
 
-      <div className="row">
+      <div className="row g-4">
+        <ProjectCard
+          img={img1}
+          title="Portfolio Website"
+          desc="Responsive portfolio website built using React and Bootstrap."
+          tag1="React"
+          tag2="Bootstrap"
+          color1="primary"
+          color2="dark"
+        />
 
-        {/* Card 1 */}
-        <div className="col-md-4">
-          <div style={{boxShadow:"0 4px 10px rgba(0,0,0,0.2)",borderRadius:"10px",overflow:"hidden"}}>
-            <img src={img1} style={{width:"100%",height:"220px",objectFit:"cover"}} />
-            <div style={{padding:"15px"}}>
-              <h4>Portfolio Website</h4>
-              <p>Responsive portfolio website built using React and Bootstrap.</p>
+        <ProjectCard
+          img={img2}
+          title="Facebook Login Page"
+          desc="A responsive Facebook login page clone built using HTML and CSS, replicating the original interface with a clean and user-friendly design."
+          tag1="React"
+          tag2="JavaScript"
+          color1="success"
+          color2="warning text-dark"
+        />
 
-              <span className="badge bg-primary me-2">React</span>
-              <span className="badge bg-dark">Bootstrap</span>
-
-              <br /><br />
-
-              <button className="btn btn-primary me-2">Live Demo</button>
-              <button className="btn btn-outline-dark">GitHub</button>
-            </div>
-          </div>
-        </div>
-
-        {/* Card 2 */}
-        <div className="col-md-4">
-          <div style={{boxShadow:"0 4px 10px rgba(0,0,0,0.2)",borderRadius:"10px",overflow:"hidden"}}>
-            <img src={img2} style={{width:"100%",height:"220px",objectFit:"cover"}} />
-            <div style={{padding:"15px"}}>
-              <h4>Todo App</h4>
-              <p>Task management application with CRUD features.</p>
-
-              <span className="badge bg-success me-2">React</span>
-              <span className="badge bg-warning text-dark">JavaScript</span>
-
-              <br /><br />
-
-              <button className="btn btn-success me-2">Live Demo</button>
-              <button className="btn btn-outline-dark">GitHub</button>
-            </div>
-          </div>
-        </div>
-
-        {/* Card 3 */}
-        <div className="col-md-4">
-          <div style={{boxShadow:"0 4px 10px rgba(0,0,0,0.2)",borderRadius:"10px",overflow:"hidden"}}>
-            <img src={img3} style={{width:"100%",height:"220px",objectFit:"cover"}} />
-            <div style={{padding:"15px"}}>
-              <h4>E-Commerce UI</h4>
-              <p>Modern shopping website interface using Bootstrap.</p>
-
-              <span className="badge bg-danger me-2">HTML</span>
-              <span className="badge bg-info">CSS</span>
-
-              <br /><br />
-
-              <button className="btn btn-danger me-2">Live Demo</button>
-              <button className="btn btn-outline-dark">GitHub</button>
-            </div>
-          </div>
-        </div>
-
+        <ProjectCard
+          img={img3}
+          title="Bank Management System"
+          desc="A Bank Management System developed using Python and Flask that enables secure account management, deposits, withdrawals, and balance inquiries through a simple web interface."
+          tag1="Python"
+          tag2="Flask"
+          color1="danger"
+          color2="info"
+        />
       </div>
-    </div>
+    </section>
   );
 }
 

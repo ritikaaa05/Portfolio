@@ -7,8 +7,8 @@ function Navbar() {
         display: "flex",
         justifyContent: "space-between",
         alignItems: "center",
-        padding: "18px 60px",
-        backgroundColor: "#1e293b",
+        padding: "18px 80px",
+        backgroundColor: "#0b0f19",
         color: "#fff",
       }}
     >

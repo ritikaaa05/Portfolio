@@ -3,8 +3,8 @@ import myimg from "../assets/images/image1.jpg";
 function Hero() {
   return (
     <>
-      <section className="container py-5">
-        <div className="row align-items-center justify-content-center">
+      <section className="container-fluid py-5 px-5">
+        <div className="row align-items-center justify-content-center g-5">
           {/* Left Content */}
           <div className="col-lg-6 text-center text-lg-start">
             <h6 className="text-primary">Hello, I'm</h6>

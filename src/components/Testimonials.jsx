@@ -11,28 +11,75 @@ function Testimonials() {
       </p>
 
       <div className="row g-4">
-        <div className="col-md-4">
-          <div className="shadow text-center p-5" style={{ borderRadius: "6px" }}>
-            <img src={img1} style={{ width: "110px", height: "110px", borderRadius: "50%", objectFit: "cover" }} />
+        <div className="col-md-4 d-flex">
+          <div
+           className="card shadow border-0 text-center p-4"
+           style={{
+             width: "100%",
+             height: "420px"
+            }}
+          >
+            <div style={{ textAlign: "center", marginBottom: "20px" }}>
+            <img
+             src={img1}
+             style={{
+               width: "110px",
+               height: "110px",
+               borderRadius: "50%",
+               objectFit: "cover"
+              }}
+             />
+            </div>
             <h4 className="mt-4">John Smith</h4>
             <p style={{ color: "#f5b301", fontSize: "22px" }}>★★★★★</p>
             <p className="text-muted">Excellent work! The website was delivered on time with a clean and modern design.</p>
           </div>
         </div>
 
-        <div className="col-md-4">
-          <div className="shadow text-center p-5" style={{ borderRadius: "6px" }}>
-            <img src={img2} style={{ width: "110px", height: "110px", borderRadius: "50%", objectFit: "cover" }} />
+        <div className="col-md-4 d-flex">
+          <div
+           className="card shadow border-0 text-center p-4"
+           style={{
+             width: "100%",
+             height: "420px"
+            }}
+          >
+            <div style={{ textAlign: "center", marginBottom: "20px" }}>
+            <img
+             src={img2}
+             style={{
+               width: "110px",
+               height: "110px",
+               borderRadius: "50%",
+               objectFit: "cover"
+              }}
+             />
+            </div>
             <h4 className="mt-4">Emily Johnson</h4>
             <p style={{ color: "#f5b301", fontSize: "22px" }}>★★★★★</p>
             <p className="text-muted">Professional developer with excellent coding skills and great communication.</p>
           </div>
         </div>
 
-        <div className="col-md-4">
-          <div className="shadow text-center p-5" style={{ borderRadius: "6px" }}>
-            <img src={img3} style={{ width: "110px", height: "110px", borderRadius: "50%", objectFit: "cover" }} />
-            <h4 className="mt-4">Michael Brown</h4>
+        <div className="col-md-4 d-flex">
+          <div
+           className="card shadow border-0 text-center p-4"
+           style={{
+             width: "100%",
+             height: "420px"
+            }}
+          >
+            <div style={{ textAlign: "center", marginBottom: "20px" }}>
+            <img
+             src={img3}
+             style={{
+               width: "110px",
+               height: "110px",
+               borderRadius: "50%",
+               objectFit: "cover"
+              }}
+             />
+            </div>
             <p style={{ color: "#f5b301", fontSize: "22px" }}>★★★★★</p>
             <p className="text-muted">Highly recommended! Responsive design and quality work exceeded expectations.</p>
           </div>

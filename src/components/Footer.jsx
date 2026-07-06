@@ -22,12 +22,25 @@ function Footer() {
 
           <div className="col-md-4">
             <h3 className="fw-bold">Follow Me</h3>
-            <div style={{ fontSize: "25px" }}>
-              <span className="me-3">ⓕ</span>
-              <span className="me-3">◎</span>
-              <span className="me-3">in</span>
-              <span>⚫</span>
-            </div>
+            <div className="d-flex justify-content-center gap-3 mt-3">
+
+          <a href="https://facebook.com/yourusername" target="_blank" rel="noreferrer">
+          <i className="bi bi-facebook fs-3 text-white"></i>
+          </a>
+
+          <a href= "https://instagram.com/yourusername" target="_blank" rel="noreferrer">
+          <i className="bi bi-instagram fs-3 text-white"></i>
+          </a>
+
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer">
+          <i className="bi bi-linkedin fs-3 text-white"></i>
+          </a>
+
+          <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">
+          <i className="bi bi-github fs-3 text-white"></i>
+          </a>
+
+          </div>
           </div>
 
         </div>

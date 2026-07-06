@@ -10,9 +10,9 @@ function Experience() {
 
         <div className="col-md-6">
           <div style={{padding:"28px", boxShadow:"0 4px 15px rgba(0,0,0,0.12)", borderRadius:"6px", textAlign:"left"}}>
-            <span className="badge bg-primary mb-3">2024 - Present</span>
-            <h3 style={{fontSize:"22px"}}>Senior Full Stack Developer</h3>
-            <h6 className="text-primary">ABC Technologies</h6>
+            <span className="badge bg-primary mb-3">Present</span>
+            <h3 style={{fontSize:"22px"}}>Full Stack MERN Developer</h3>
+            <h6 className="text-primary">Personal Projects & Self Learning</h6>
             <p className="text-muted" style={{fontSize:"16px"}}>
               Developed responsive web applications using React, Node.js and MySQL.
               Worked on REST APIs and dashboard development.
@@ -22,20 +22,20 @@ function Experience() {
 
         <div className="col-md-6">
           <div style={{padding:"28px", boxShadow:"0 4px 15px rgba(0,0,0,0.12)", borderRadius:"6px", textAlign:"left"}}>
-            <span className="badge bg-success mb-3">2022 - 2024</span>
+            <span className="badge bg-success mb-3">Internship</span>
             <h3 style={{fontSize:"22px"}}>Frontend Developer</h3>
-            <h6 className="text-success">XYZ Solutions</h6>
+            <h6 className="text-success">Infosys Springboard</h6>
             <p className="text-muted" style={{fontSize:"16px"}}>
-              Designed modern user interfaces using HTML, CSS, Bootstrap and React.
+              Creating interactive user interfaces with React, HTML, CSS, and JavaScript.
             </p>
           </div>
         </div>
 
         <div className="col-md-6">
           <div style={{padding:"28px", boxShadow:"0 4px 15px rgba(0,0,0,0.12)", borderRadius:"6px", textAlign:"left"}}>
-            <span className="badge bg-warning text-dark mb-3">2021 - 2022</span>
-            <h3 style={{fontSize:"22px"}}>Web Designer</h3>
-            <h6 className="text-warning">Web Studio</h6>
+            <span className="badge bg-warning text-dark mb-3">College Projects</span>
+            <h3 style={{fontSize:"22px"}}>Student Developer</h3>
+            <h6 className="text-warning">Academic Projects</h6>
             <p className="text-muted" style={{fontSize:"16px"}}>
               Created responsive websites and landing pages using Bootstrap and JavaScript.
             </p>
@@ -44,11 +44,11 @@ function Experience() {
 
         <div className="col-md-6">
           <div style={{padding:"28px", boxShadow:"0 4px 15px rgba(0,0,0,0.12)", borderRadius:"6px", textAlign:"left"}}>
-            <span className="badge bg-danger mb-3">2020 - 2021</span>
-            <h3 style={{fontSize:"22px"}}>Intern Web Developer</h3>
-            <h6 className="text-danger">Tech Startup</h6>
+            <span className="badge bg-danger mb-3">Training</span>
+            <h3 style={{fontSize:"22px"}}>Web Development Trainee</h3>
+            <h6 className="text-danger">IBM SkillsBuild</h6>
             <p className="text-muted" style={{fontSize:"16px"}}>
-              Learned frontend development, debugging and website maintenance while working on live projects.
+              Building modern, responsive, and high-performance websites using the latest web technologies.
             </p>
           </div>
         </div>

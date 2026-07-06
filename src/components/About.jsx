@@ -11,7 +11,7 @@ function About() {
           </p>
         </div>
 
-        <div className="row align-items-center">
+        <div className="row text-start">
           {/* Image */}
           <div className="col-lg-5 text-center mb-4 mb-lg-0">
             <img
@@ -33,8 +33,8 @@ function About() {
               modern websites and continuously learning new technologies.
             </p>
 
-            <div className="row mt-4">
-              <div className="col-md-6">
+            <div className="row mt-4 text-start">
+              <div className="col-md-6 text-start">
                 <p>
                   <strong>Name:</strong> Ritika Singh
                 </p>
@@ -48,9 +48,9 @@ function About() {
                 </p>
               </div>
 
-              <div className="col-md-6">
+              <div className="col-md-6 text-start">
                 <p>
-                  <strong>Experience:</strong> 3+ Years
+                  <strong>Experience:</strong> Student
                 </p>
 
                 <p>

@@ -12,29 +12,42 @@ function Services() {
         {/* Card 1 */}
         <div className="col-md-4">
           <div
-            className="shadow text-center p-5"
-            style={{ borderRadius: "8px", minHeight: "320px" }}
+           className="card shadow border-0 text-center p-4"
+           style={{
+            width: "100%",
+            height: "380px",
+            display: "flex",
+            justifyContent: "space-between"
+           }}
           >
             <h1 style={{ color: "#0d6efd", fontSize: "50px" }}>{"</>"}</h1>
 
-            <h3 style={{ fontSize: "32px" }}>Web Development</h3>
+            <h3 style={{ fontSize: "32px" }}>Frontend Development</h3>
 
             <p className="text-muted" style={{ fontSize: "17px" }}>
-              Build responsive and modern websites using HTML,
-              CSS, Bootstrap and React.
+              Build responsive and modern websites using HTML, CSS, JavaScript, Bootstrap and React.js.
             </p>
-
-            <button className="btn btn-outline-primary w-100">
-              Learn More
+            <div style={{ marginTop: "auto" }}>
+            <button
+             className="btn btn-outline-danger"
+             style={{ width: "140px", fontSize: "15px" }}
+            >
+             Learn More
             </button>
+            </div>
           </div>
         </div>
 
         {/* Card 2 */}
         <div className="col-md-4">
           <div
-            className="shadow text-center p-5"
-            style={{ borderRadius: "8px", minHeight: "320px" }}
+           className="card shadow border-0 text-center p-4"
+           style={{
+             width: "100%",
+            height: "380px",
+            display: "flex",
+            justifyContent: "space-between"
+          }}
           >
             <h1 style={{ color: "green", fontSize: "50px" }}>🎨</h1>
 
@@ -43,31 +56,43 @@ function Services() {
               Design clean, attractive and user friendly website
               interfaces.
             </p>
-
-            <button className="btn btn-outline-success w-100">
-              Learn More
+            <div style={{ marginTop: "auto" }}>
+            <button
+             className="btn btn-outline-danger"
+             style={{ width: "140px", fontSize: "15px" }}
+            >
+             Learn More
             </button>
+            </div>
           </div>
         </div>
 
         {/* Card 3 */}
         <div className="col-md-4">
           <div
-            className="shadow text-center p-5"
-            style={{ borderRadius: "8px", minHeight: "320px" }}
+           className="card shadow border-0 text-center p-4"
+           style={{
+             width: "100%",
+             height: "380px",
+             display: "flex",
+             justifyContent: "space-between"
+            }}
           >
             <h1 style={{ color: "#dc3545", fontSize: "50px" }}>🗄️</h1>
 
-            <h3 style={{ fontSize: "32px" }}>Backend Development</h3>
+            <h3 style={{ fontSize: "32px" }}>MERN Stack Development</h3>
 
             <p className="text-muted" style={{ fontSize: "17px" }}>
-              Create secure REST APIs using Node.js,
-              Express.js and MySQL.
+              Develop complete full-stack web applications using MongoDB, Express.js, React.js and Node.js.
             </p>
-
-            <button className="btn btn-outline-danger w-100">
-              Learn More
+            <div style={{ marginTop: "auto" }}>
+            <button
+             className="btn btn-outline-danger"
+             style={{ width: "140px", fontSize: "15px" }}
+            >
+             Learn More
             </button>
+            </div>
           </div>
         </div>
 
