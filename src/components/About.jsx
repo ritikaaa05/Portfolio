@@ -3,10 +3,10 @@ import Abimg from "../assets/images/image2.jpg";
 function About() {
   return (
     <>
-      <section className="container py-5">
+      <section id="about" className="container py-5">
         <div className="text-center mb-5">
           <h1 className="fw-bold">About Me</h1>
-          <p className="text-muted">
+          <p className="text-white">
             Learn more about my background and experience.
           </p>
         </div>
@@ -27,7 +27,7 @@ function About() {
               Full Stack MERN Developer
             </h2>
 
-            <p className="text-muted">
+            <p className="text-white">
               I am a passionate MERN Stack Developer with experience in building
               responsive and user-friendly web applications. I enjoy creating
               modern websites and continuously learning new technologies.
@@ -63,8 +63,15 @@ function About() {
               </div>
             </div>
 
-            <button className="btn btn-primary mt-3">
-              Contact Me
+            <button
+             className="btn btn-primary"
+             onClick={() =>
+             document.getElementById("contact").scrollIntoView({
+             behavior: "smooth",
+           })
+            }
+          >
+               Contact Me
             </button>
           </div>
         </div>

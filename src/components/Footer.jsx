@@ -13,13 +13,16 @@ function Footer() {
           </div>
 
           <div className="col-md-4">
-            <h3 className="fw-bold">Quick Links</h3>
-            <p>Home</p>
-            <p>About</p>
-            <p>Projects</p>
-            <p>Contact</p>
-          </div>
+           <h3 className="fw-bold">Quick Links</h3>
 
+           <p><a href="#home" className="text-white text-decoration-none">Home</a></p>
+
+           <p><a href="#about" className="text-white text-decoration-none">About</a></p>
+
+           <p><a href="#projects" className="text-white text-decoration-none">Projects</a></p>
+
+           <p><a href="#contact" className="text-white text-decoration-none">Contact</a></p>
+           </div>
           <div className="col-md-4">
             <h3 className="fw-bold">Follow Me</h3>
             <div className="d-flex justify-content-center gap-3 mt-3">
@@ -32,11 +35,11 @@ function Footer() {
           <i className="bi bi-instagram fs-3 text-white"></i>
           </a>
 
-          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer">
+          <a href="https://linkedin.com/in/ritika-singh-1014a5380" target="_blank" rel="noreferrer">
           <i className="bi bi-linkedin fs-3 text-white"></i>
           </a>
 
-          <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">
+          <a href="https://github.com/ritikaaa05" target="_blank" rel="noreferrer">
           <i className="bi bi-github fs-3 text-white"></i>
           </a>
 

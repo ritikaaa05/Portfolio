@@ -3,7 +3,7 @@ function Skills() {
     <section className="container py-5">
 
       <h1 className="text-center fw-bold">My Skills</h1>
-      <p className="text-center text-muted mb-5">
+      <p className="text-center text-white mb-5">
         Technologies and tools I work with.
       </p>
 

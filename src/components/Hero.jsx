@@ -3,13 +3,14 @@ import myimg from "../assets/images/image1.jpg";
 function Hero() {
   return (
     <>
-      <section className="container-fluid py-5 px-5">
+      <section id="home" className="container-fluid py-5 px-5">
         <div className="row align-items-center justify-content-center g-5">
           {/* Left Content */}
           <div className="col-lg-6 text-center text-lg-start">
             <h6 className="text-primary">Hello, I'm</h6>
 
             <h1 className="display-4 fw-bold">Ritika Singh</h1>
+            <div style={{ width: "80px", height: "4px", background: "#38bdf8", borderRadius: "20px", marginBottom: "18px" }}></div>
 
             <h3 className="text-secondary mb-3">
               Full Stack MERN Developer
@@ -39,6 +40,8 @@ function Hero() {
               style={{
                 width: "320px",
                 height: "320px",
+                boxShadow: "0 0 35px rgba(56, 189, 248, 0.35)",
+                border: "5px solid #1e293b",
                 objectFit: "cover",
               }}
             />

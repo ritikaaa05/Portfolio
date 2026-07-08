@@ -6,7 +6,7 @@ function Testimonials() {
   return (
     <section className="container py-5">
       <h1 className="text-center fw-bold">Client Testimonials</h1>
-      <p className="text-center text-muted mb-5">
+      <p className="text-center text-white mb-5">
         What clients say about my work.
       </p>
 
@@ -32,7 +32,7 @@ function Testimonials() {
             </div>
             <h4 className="mt-4">John Smith</h4>
             <p style={{ color: "#f5b301", fontSize: "22px" }}>★★★★★</p>
-            <p className="text-muted">Excellent work! The website was delivered on time with a clean and modern design.</p>
+            <p className="text-white">Excellent work! The website was delivered on time with a clean and modern design.</p>
           </div>
         </div>
 
@@ -57,7 +57,7 @@ function Testimonials() {
             </div>
             <h4 className="mt-4">Emily Johnson</h4>
             <p style={{ color: "#f5b301", fontSize: "22px" }}>★★★★★</p>
-            <p className="text-muted">Professional developer with excellent coding skills and great communication.</p>
+            <p className="text-white">Professional developer with excellent coding skills and great communication.</p>
           </div>
         </div>
 
@@ -81,7 +81,7 @@ function Testimonials() {
              />
             </div>
             <p style={{ color: "#f5b301", fontSize: "22px" }}>★★★★★</p>
-            <p className="text-muted">Highly recommended! Responsive design and quality work exceeded expectations.</p>
+            <p className="text-white">Highly recommended! Responsive design and quality work exceeded expectations.</p>
           </div>
         </div>
       </div>
